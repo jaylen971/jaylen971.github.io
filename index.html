@@ -5,16 +5,17 @@
 *{box-sizing:border-box;margin:0}
 body{background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh;display:flex;justify-content:center;padding:40px 20px 56px}
 body.kompa{--acc:var(--kmp)} body.gouyad{--acc:var(--gyd)}
+body.sub{padding-bottom:40px} .sub .soc{margin-bottom:100px}
 main{width:100%;max-width:480px;position:relative}
-.home{position:absolute;left:0;top:-4px;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;display:none;align-items:center;justify-content:center;color:var(--fg);background:#141414;text-decoration:none}
-.home:hover{border-color:var(--acc);color:var(--acc)} .home svg{width:22px;height:22px}
+.home{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);height:54px;padding:0 24px 0 18px;gap:10px;border:2px solid var(--acc);border-radius:999px;display:none;align-items:center;justify-content:center;color:var(--acc);background:rgba(20,20,20,.88);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);text-decoration:none;font-size:13px;font-weight:800;letter-spacing:.2em;box-shadow:0 6px 22px rgba(0,0,0,.6);z-index:10}
+.home:hover{background:var(--acc);color:#0b0b0b} .home svg{width:26px;height:26px}
 .sub .home{display:flex}
 header{text-align:center;margin-bottom:34px}
 .lab{letter-spacing:.38em;font-size:12px;color:var(--lab);font-weight:700}
 h1{font-size:40px;letter-spacing:.14em;margin:14px 0 10px;font-weight:800}
-.bar{width:64px;height:3px;margin:0 auto 14px;background:linear-gradient(90deg,var(--kmp) 50%,var(--gyd) 50%)}
+.bar{width:64px;height:3px;margin:0 auto 16px;background:linear-gradient(90deg,var(--kmp) 50%,var(--gyd) 50%)}
 .sub .bar{background:var(--acc)}
-.tag{font-size:15px;font-weight:700;letter-spacing:.18em}
+.tag{font-size:26px;font-weight:800;letter-spacing:.16em}
 .tag .k{color:var(--kmp)} .tag .g{color:var(--gyd)} .tag .d{color:var(--mut)}
 .r{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 20px;border:1px solid var(--line);border-left:3px solid var(--c);border-radius:14px;margin-bottom:12px;color:var(--fg);text-decoration:none;background:#141414;transition:border-color .15s,transform .15s}
 .k{--c:var(--kmp)} .g{--c:var(--gyd)}
@@ -32,7 +33,7 @@ h2{font-size:12px;letter-spacing:.3em;color:var(--mut);margin:26px 0 12px;font-w
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head>
 <body class="home-v"><main>
-<a class="home" href="#" aria-label="Accueil" title="Accueil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-6h4v6"/></svg></a>
+<a class="home" href="#" aria-label="Accueil" title="Accueil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-6h4v6"/></svg>ACCUEIL</a>
 <header><div class="lab">JAYLEN 971 RECORDS</div><h1>JAYLEN971</h1><div class="bar"></div>
 <p class="tag vh v"><span class="k">KOMPA</span> <span class="d">·</span> <span class="g">GOUYAD</span></p>
 <p class="tag vk v"><span class="k">KOMPA</span></p><p class="tag vg v"><span class="g">GOUYAD</span></p></header>
