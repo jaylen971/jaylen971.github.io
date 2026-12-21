@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cadeau · JAYLEN 971 RECORDS</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#000;color:#f5f1e8;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center;min-height:100vh}
+.top{display:flex;justify-content:space-between;padding:18px 18px 0;font-size:12px;letter-spacing:.2em;font-weight:800}
+.top a{color:#f5f1e8;text-decoration:none}
+.hero{padding:54px 20px 26px;background:radial-gradient(ellipse at 50% 30%,#5a0d16 0%,#1a0306 45%,#000 80%)}
+.lab{letter-spacing:.38em;font-size:12px;font-weight:700;color:#e6d3a3}
+.gift{font-size:13px;letter-spacing:.28em;font-weight:800;color:#e82430;margin:44px 0 10px}
+h1{font-size:64px;font-weight:800;letter-spacing:.02em;color:#fff}h1 span{color:#e82430}
+.sub{font-size:14px;letter-spacing:.2em;font-weight:700;margin-top:14px}
+.card{background:#fcf8f6;color:#222;border-radius:22px;max-width:440px;margin:6px 18px 0;padding:26px 22px}
+@media(min-width:480px){.card{margin:6px auto 0}}
+.card h2{color:#e82430;font-size:25px;margin-bottom:6px}
+.cdl{font-size:13px;color:#666;margin-bottom:8px}
+.cd{font-weight:800;font-size:32px;color:#e82430;letter-spacing:.03em}
+.foot{padding:30px 20px 44px;font-size:14px;line-height:1.9}.foot a{color:#e6d3a3}
+.snow{position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(2px 2px at 140px 90px,#fff,transparent),radial-gradient(3px 3px at 260px 40px,#fff,transparent),radial-gradient(2px 2px at 330px 150px,#fff,transparent),radial-gradient(2px 2px at 80px 170px,#fff,transparent);background-size:360px 200px;animation:f 9s linear infinite;opacity:.7}
+@keyframes f{to{background-position:0 200px}}
+@media (prefers-reduced-motion:reduce){.snow{animation:none}}
+</style></head><body>
+<div class="snow"></div>
+<div class="top"><a href="../">← ACCUEIL</a><span>🎁 CADEAUX</span></div>
+<div class="hero"><div class="lab">JAYLEN 971 RECORDS</div>
+<div class="gift">🎁 GRATUIT</div><h1>Nwèl<span>…</span></h1><p class="sub">UN CADEAU DE JAYLEN971</p></div>
+<div class="card"><h2>🎁 Ton cadeau arrive</h2><div class="cdl">Disponible mardi 22 décembre à 18 h</div><div class="cd" id="cd">--</div></div>
+<div class="foot">Suis-moi<br><a href="https://www.tiktok.com/@jaylen971records">TikTok</a> · <a href="https://www.instagram.com/jaylen971records/">Instagram</a><br><br>Bon Nwèl à toi 🎄</div>
+<script>
+(function(){var T=new Date('2026-12-22T18:00:00+01:00').getTime(),c=document.getElementById('cd');
+function p(n){return(n<10?'0':'')+n}
+function t(){var d=T-Date.now();if(d<=0){c.textContent='Ton cadeau arrive…';setTimeout(function(){location.replace(location.pathname+'?t='+Date.now())},15000);return}
+var s=Math.floor(d/1000);c.textContent=p(Math.floor(s/3600))+' h '+p(Math.floor(s%3600/60))+' min '+p(s%60)+' s';setTimeout(t,1000)}t()})();
+</script></body></html>
