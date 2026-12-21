@@ -16,15 +16,17 @@ h1{font-size:64px;font-weight:800;letter-spacing:.02em;color:#fff}h1 span{color:
 .card h2{color:#e82430;font-size:25px;margin-bottom:6px}
 .cdl{font-size:13px;color:#666;margin-bottom:8px}
 .cd{font-weight:800;font-size:32px;color:#e82430;letter-spacing:.03em}
-.foot{padding:30px 20px 44px;font-size:14px;line-height:1.9}.foot a{color:#e6d3a3}
+.foot{padding:30px 20px 120px;font-size:14px;line-height:1.9}.foot a{color:#e6d3a3}
 .snow{position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(2px 2px at 140px 90px,#fff,transparent),radial-gradient(3px 3px at 260px 40px,#fff,transparent),radial-gradient(2px 2px at 330px 150px,#fff,transparent),radial-gradient(2px 2px at 80px 170px,#fff,transparent);background-size:360px 200px;animation:f 9s linear infinite;opacity:.7}
 @keyframes f{to{background-position:0 200px}}
 @media (prefers-reduced-motion:reduce){.snow{animation:none}}
+.home{--acc:#3ecf8e;position:fixed;left:50%;bottom:24px;transform:translateX(-50%);height:54px;padding:0 24px 0 18px;gap:10px;border:2px solid var(--acc);border-radius:999px;display:flex;align-items:center;justify-content:center;color:var(--acc);background:rgba(20,20,20,.88);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);text-decoration:none;font-size:13px;font-weight:800;letter-spacing:.2em;box-shadow:0 6px 22px rgba(0,0,0,.6);z-index:10}
+.home:hover{background:var(--acc);color:#0b0b0b}.home svg{width:26px;height:26px}
 </style></head><body>
 <div class="snow"></div>
-<div class="top"><a href="../">← ACCUEIL</a><span>🎁 CADEAUX</span></div>
+<a class="home" href="../" aria-label="Accueil" title="Accueil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-6h4v6"/></svg>ACCUEIL</a>
 <div class="hero"><div class="lab">JAYLEN 971 RECORDS</div>
-<div class="gift">🎁 GRATUIT</div><h1>Nwèl<span>…</span></h1><p class="sub">UN CADEAU DE JAYLEN971</p></div>
+<div style="height:44px"></div><h1>Nwèl<span>…</span></h1><p class="sub">UN CADEAU DE JAYLEN971</p></div>
 <div class="card"><h2>🎁 Ton cadeau arrive</h2><div class="cdl">Disponible mardi 22 décembre à 18 h</div><div class="cd" id="cd">--</div></div>
 <div class="foot">Suis-moi<br><a href="https://www.tiktok.com/@jaylen971records">TikTok</a> · <a href="https://www.instagram.com/jaylen971records/">Instagram</a><br><br>Bon Nwèl à toi 🎄</div>
 <script>
