@@ -16,6 +16,10 @@ h1{font-size:64px;font-weight:800;letter-spacing:.02em;color:#fff}h1 span{color:
 .card h2{color:#e82430;font-size:25px;margin-bottom:6px}
 .cdl{font-size:13px;color:#666;margin-bottom:8px}
 .cd{font-weight:800;font-size:32px;color:#e82430;letter-spacing:.03em}
+h1.t{font-size:44px;line-height:1.15}
+#card audio{width:100%;margin:12px 0 18px}
+.dl{display:block;background:#e82430;color:#fff;text-decoration:none;font-weight:800;font-size:16px;padding:15px 18px;border-radius:999px}
+.dl:hover{background:#c41d28}
 .foot{padding:30px 20px 120px;font-size:14px;line-height:1.9}.foot a{color:#e6d3a3}
 .snow{position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(2px 2px at 140px 90px,#fff,transparent),radial-gradient(3px 3px at 260px 40px,#fff,transparent),radial-gradient(2px 2px at 330px 150px,#fff,transparent),radial-gradient(2px 2px at 80px 170px,#fff,transparent);background-size:360px 200px;animation:f 9s linear infinite;opacity:.7}
 @keyframes f{to{background-position:0 200px}}
@@ -26,13 +30,22 @@ h1{font-size:64px;font-weight:800;letter-spacing:.02em;color:#fff}h1 span{color:
 <div class="snow"></div>
 <a class="home" href="../" aria-label="Accueil" title="Accueil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-6h4v6"/></svg>ACCUEIL</a>
 <div class="hero"><div class="lab">JAYLEN 971 RECORDS</div>
-<div style="height:44px"></div><h1>Nwèl<span>…</span></h1><p class="sub">UN CADEAU DE JAYLEN971</p></div>
-<div class="card"><h2>🎁 Ton cadeau arrive</h2><div class="cdl">Disponible mardi 22 décembre à 18 h</div><div class="cd" id="cd">--</div></div>
+<div style="height:44px"></div><h1 id="h1">Nwèl<span>…</span></h1><p class="sub">UN CADEAU DE JAYLEN971</p></div>
+<div class="card" id="card"><h2>🎁 Ton cadeau arrive</h2><div class="cdl">Disponible mardi 22 décembre à 18 h</div><div class="cd" id="cd">--</div></div>
 <div class="foot">Suis-moi<br><a href="https://www.tiktok.com/@jaylen971records">TikTok</a> · <a href="https://www.instagram.com/jaylen971records/">Instagram</a><br><br>Bon Nwèl à toi 🎄</div>
 <script>
-(function(){var T=new Date('2026-12-22T18:00:00+01:00').getTime(),c=document.getElementById('cd');
+(function(){var T=new Date('2026-12-22T18:00:00+01:00').getTime(),c=document.getElementById('cd'),done=false;
+var F='Nw%C3%A8l%20pa%20f%C3%A8%20de%20fwa.mp3';
 function p(n){return(n<10?'0':'')+n}
-function t(){var d=T-Date.now();if(d<=0){c.textContent='Ton cadeau arrive…';setTimeout(function(){location.replace(location.pathname+'?t='+Date.now())},15000);return}
+function g(path,title){try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({event:true,path:path,title:title})}catch(e){}}
+function reveal(){if(done)return;done=true;
+var h=document.getElementById('h1');h.className='t';h.innerHTML='Nw\u00e8l <span>pa f\u00e8 de fwa</span>';
+document.title='Nw\u00e8l pa f\u00e8 de fwa \u00b7 JAYLEN 971 RECORDS';
+var k=document.getElementById('card');
+k.innerHTML='<h2>\ud83c\udf81 Ton cadeau est l\u00e0</h2><audio id="au" controls preload="none" src="'+F+'"></audio><a class="dl" id="dl" href="'+F+'" download="Nw\u00e8l pa f\u00e8 de fwa.mp3">T\u00e9l\u00e9charger gratuitement</a>';
+var played=false;document.getElementById('au').addEventListener('play',function(){if(!played){played=true;g('ecoute-nwel','\u00c9coute Nw\u00e8l pa f\u00e8 de fwa')}});
+document.getElementById('dl').addEventListener('click',function(){g('telechargement-nwel','T\u00e9l\u00e9chargement Nw\u00e8l pa f\u00e8 de fwa')})}
+function t(){var d=T-Date.now();if(d<=0){reveal();return}
 var s=Math.floor(d/1000);c.textContent=p(Math.floor(s/3600))+' h '+p(Math.floor(s%3600/60))+' min '+p(s%60)+' s';setTimeout(t,1000)}t()})();
 </script><script data-goatcounter="https://jaylen971.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
